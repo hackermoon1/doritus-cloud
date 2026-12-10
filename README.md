@@ -22,7 +22,15 @@ Focado nos estudantes do estado de São Paulo.
    - Se deseja enviar direto ou salvar como rascunho.
    - A porcentagem de acertos desejada.
    - O tempo de espera (delay) para o envio de cada atividade.
-6. Aguarde no site enquanto o sistema realiza as tarefas automaticamente.
+6. O sistema inicia o processamento automaticamente.
+
+<div align="center">
+
+> **Importante:** Não há necessidade de ficar no site para realizar as atividades.  
+> Elas são feitas mesmo com o plano fechado pelo nosso servidor.  
+> O processo só será interrompido se o usuário usar a função de **cancelar**, que irá cancelar o pedido de realizar as atividades.
+
+</div>
 
 ## Funcionalidades Principais
 
