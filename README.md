@@ -32,7 +32,7 @@ Focado nos estudantes do estado de São Paulo.
 |----------------|----------|
 | **Atividades Pendentes** | Resolve automaticamente suas tarefas em qualquer status (pendentes, expiradas ou em rascunho). |
 | **Redações Pendentes** | Gera textos automaticamente via Inteligência Artificial e salva a redação como rascunho. |
-| **Correção Moon** | Modifica as notas de atividades já entregues para a nota máxima. *(Atualmente suporta apenas atividades e redações).* |
+| **Correção Moon** | A função Correção Moon vem para adicionar sempre que for identificada uma nova falha, trazendo um recurso novo que visa trocar notas de atividades, reenviar atividades, entre outras possíveis falhas que, se forem descobertas, serão implementadas no sistema ao longo do ano letivo atual. |
 
 </div>
 
