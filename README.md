@@ -57,7 +57,7 @@ Caso tenha problemas ou dúvidas, você pode:
 
 <div align="center">
 
-**Desenvolvedor:** [hackermoon1](https://github.com/hackermoon1)  
-**Moon Scripts:** [Discord](https://discord.com/invite/moonscripts)
+**Desenvolvedor** [hackermoon1](https://github.com/hackermoon1)  
+**Moon Scripts** [Discord](https://discord.com/invite/moonscripts)
 
 </div>
